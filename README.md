@@ -42,65 +42,18 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 ## SaaS/Hosted Platforms
 
-
-
-- **[Xero History & Notes (Audit Trail & Assurance Dashboard)](https://xero.com)**  
-
-  Cloud accounting audit log and assurance suite recording user-level invoice edits, bank reconciliation changes, user login history, and advisor access trails across every financial record.
-
-
-
-- **[BlackLine](https://blackline.com)**  
-
-  Market-leading financial close and account reconciliation SaaS automating high-volume transaction matching, balance sheet substantiation, journal entry controls, and audit binder preparation.
-
-
-
-- **[FloQast](https://floqast.com)**  
-
-  Accounting workflow and close management platform built by former auditors uniting month-end close checklists, automated account reconciliations, Flux variance analysis, and SOX compliance controls.
-
-
-
-- **[Trintech (Cadency & Adra)](https://trintech.com)**  
-
-  Enterprise Record-to-Report (R2R) and financial close automation suite offering high-volume bank/ERP reconciliation, journal entry governance, and audit-trail compliance.
-
-
-
-- **[AuditBoard](https://auditboard.com)**  
-
-  Cloud-native audit, risk, and SOX compliance management platform streamlining internal audit workpapers, automated control testing, Segregation of Duties (SoD), and issue remediation.
-
-
-
-- **[Workiva](https://workiva.com)**  
-
-  Connected financial reporting, SOX compliance, and ESG disclosure platform linking live ERP numbers directly into SEC/XBRL filings and auditable board reports with full cell-level lineage.
-
-
-
-- **[Vanta](https://vanta.com)**  
-
-  Automated trust and compliance management platform continuously monitoring cloud, identity, and financial access controls for SOC 2, ISO 27001, PCI-DSS, and SOX readiness.
-
-
-
-- **[Drata](https://drata.com)**  
-
-  Continuous security and compliance automation platform collecting real-time control evidence across cloud infrastructure, HRIS, and code repositories to keep organizations audit-ready year-round.
-
-
-
-- **[Sage Audit Trail (Sage Intacct & Sage X3)](https://sage.com)**  
-
-  Built-in enterprise financial audit logging and change-history engine tracking every journal entry creation, modification, approval, and user session across Sage accounting and ERP suites.
-
-
-
-- **[Intuit QuickBooks Audit Log](https://intuit.com)**  
-
-  Immutable activity log built into QuickBooks Online and Enterprise tracking every transaction creation, edit, deletion, reconciliation, and user permission change with before-and-after diffs.
+| Product | Description | Starting Pricing | Free Tier / Trial Limits | Company Size (Valuation / Revenue) |
+| :--- | :--- | :--- | :--- | :--- |
+| **[Intuit QuickBooks Audit Log](https://intuit.com)** | Immutable activity log built into QuickBooks Online and Enterprise tracking every transaction creation, edit, deletion, reconciliation, and user permission change with before-and-after diffs. | **$0/mo** (QuickBooks Free); **$20/mo** (Solopreneur); **$38/mo** (Simple Start) | **Free forever tier** (1 user, restricted custom invoice counts & manual receipt uploads) or **30-day free trial** on paid plans (credit card required upfront) | **~$73B–$75B** market cap (~$21.45B annual revenue) |
+| **[Sage Audit Trail (Sage Intacct & Sage X3)](https://sage.com)** | Built-in enterprise financial audit logging and change-history engine tracking every journal entry creation, modification, approval, and user session across Sage accounting and ERP suites. | **~$10,920/yr** (Sage Intacct core financial management, 1 user) | **No free tier or self-serve free trial**; requires guided product demo & paid subscription | **~$13B–$13.3B** market cap (~$3.73B annual revenue) |
+| **[Xero History & Notes (Audit Trail & Assurance Dashboard)](https://xero.com)** | Cloud accounting audit log and assurance suite recording user-level invoice edits, bank reconciliation changes, user login history, and advisor access trails across every financial record. | **~$27–$32/mo** (Early / Starter tier) | **30-day free trial** (full feature access, no credit card required; becomes read-only after 30 days). Entry paid tier capped at 20 invoices & 5–10 bills/mo | **~$6B–$9B+ USD** market cap (~$1.6B+ USD annual revenue) |
+| **[Vanta](https://vanta.com)** | Automated trust and compliance management platform continuously monitoring cloud, identity, and financial access controls for SOC 2, ISO 27001, PCI-DSS, and SOX readiness. | **~$10,000–$14,000/yr** (Essentials tier for 1–20 employees, single framework) | **No free tier or self-serve free trial**; requires sales demo and annual contract | **~$4.15B–$4.2B** valuation (~$300M ARR) |
+| **[Workiva](https://workiva.com)** | Connected financial reporting, SOX compliance, and ESG disclosure platform linking live ERP numbers directly into SEC/XBRL filings and auditable board reports with full cell-level lineage. | **~$128,000+/yr** (typical SMB starting deployment) | **No free tier or self-serve free trial**; requires sales consultation and custom demo | **~$3.3B–$3.5B** market cap (~$1.0B LTM revenue) |
+| **[AuditBoard](https://auditboard.com)** | Cloud-native audit, risk, and SOX compliance management platform streamlining internal audit workpapers, automated control testing, Segregation of Duties (SoD), and issue remediation. | **~$30,000–$40,000+/yr** (entry-level mid-market deployment) | **No free tier or self-serve free trial**; requires formal sales consultation and scheduled demo | **~$3.0B+** acquisition valuation (~$300M+ ARR) |
+| **[Trintech (Cadency & Adra)](https://trintech.com)** | Enterprise Record-to-Report (R2R) and financial close automation suite offering high-volume bank/ERP reconciliation, journal entry governance, and audit-trail compliance. | **~$30,000+/yr** (Adra mid-market); **~$300,000+/yr** (Cadency enterprise) | **No free tier or self-serve free trial**; requires formal sales demo and custom scoping | **~$2.0B** valuation (~$200M annual revenue) |
+| **[Drata](https://drata.com)** | Continuous security and compliance automation platform collecting real-time control evidence across cloud infrastructure, HRIS, and code repositories to keep organizations audit-ready year-round. | **~$7,500–$15,000/yr** (Foundation / Essential tier for <50 employees) | **No free tier or self-serve free trial**; requires sales demo and custom quote | **~$2.0B** valuation (~$100M ARR) |
+| **[FloQast](https://floqast.com)** | Accounting workflow and close management platform built by former auditors uniting month-end close checklists, automated account reconciliations, Flux variance analysis, and SOX compliance controls. | **~$999/mo** (~$12,000–$15,000/yr baseline) | **No free tier or self-serve free trial**; requires sales-led demo and evaluation | **~$1.6B** valuation (~$200M ARR) |
+| **[BlackLine](https://blackline.com)** | Market-leading financial close and account reconciliation SaaS automating high-volume transaction matching, balance sheet substantiation, journal entry controls, and audit binder preparation. | **~$17,500–$35,000+/yr** (entry-level mid-market deployment) | **No free tier or self-serve free trial**; requires scheduled demo and guided proof-of-concept | **~$1.4B–$1.5B** market cap (~$500M–$600M annual revenue) |
 
 
 
